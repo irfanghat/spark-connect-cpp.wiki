@@ -1,5 +1,3 @@
-# Spark Connect C++
-
 A **C++ client for Apache Spark** via **Spark Connect**, enabling C++ applications to execute Spark SQL workloads against remote Spark clusters without requiring JVM dependencies.
 
 Spark Connect introduced a **decoupled client–server architecture** for Apache Spark, where client applications construct logical query plans that are executed remotely by a Spark server. This project delivers an **idiomatic, high-performance C++ interface** for building and submitting Spark queries, with efficient **Apache Arrow–based columnar data exchange** over gRPC.
@@ -11,7 +9,7 @@ The library is intended for environments where:
 * Tight control over memory and system resources is important
 * Existing performance-critical C++ systems need to integrate with Spark
 
-**Status:** *Work in Progress*
+**Status:** *This is still a Work in Progress*
 
 ![Architecture Diagram](https://github.com/irfanghat/spark-connect-cpp/blob/branch-4.1-dev/docs/ARCHITECTURE_DIAGRAM.png?raw=true)
 
